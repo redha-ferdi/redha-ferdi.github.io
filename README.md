@@ -4,14 +4,14 @@
 
 Portfolio statique présentant mon parcours (20+ ans d’expérience en environnements critiques et réglementés, dont 5 ans comme CTO à l’international), mes axes d’expertise et une sélection de laboratoires techniques.
 
-- **Localisation / disponibilité :** Île-de-France (Chatou) — disponible immédiatement
+- **Localisation / disponibilité :** Île-de-France — disponible immédiatement
 - **Site en ligne :** [https://redha-ferdi.github.io](https://redha-ferdi.github.io)
 
 ## Contenu du portfolio
 
-- **CV publics dépersonnalisés** : déclinaisons [RSSI / Cybersécurité](assets/cv/cv-rssi.pdf) et [Head of IT Infrastructure & Operations](assets/cv/cv-infrastructure.pdf).
-- **Laboratoires & outils** : exercices reproductibles en cybersécurité, automatisation systèmes/cloud, supervision et interopérabilité santé.
-- **Formation continue** : modules et certifications en cybersécurité et IA (distinction explicite entre acquis et en cours).
+- **CV publics dépersonnalisés :** déclinaisons RSSI / Cybersécurité et Head of IT Infrastructure & Operations.
+- **Laboratoires & outils :** exercices reproductibles en cybersécurité, automatisation systèmes/cloud, supervision et interopérabilité santé.
+- **Formation continue :** modules et certifications en cybersécurité et IA (distinction explicite entre acquis et en cours).
 
 ## Dépôts associés
 
@@ -29,6 +29,6 @@ Portfolio statique présentant mon parcours (20+ ans d’expérience en environn
 
 ## Périmètre & confidentialité
 
-- Site 100 % statique (HTML/CSS/JS), sans serveur applicatif, sans tracker ni collecte de données par le site.
+- Site statique (HTML/CSS/JS), sans serveur applicatif, sans tracker ni collecte de données par le site.
 - Les laboratoires et études de cas (dont Botium Toys et Pentest-Lab) sont des simulations pédagogiques isolées, pas des audits clients.
 - Les CV publiés sont des versions dépersonnalisées ; aucune donnée interne, configuration réelle ou coordonnée directe n’est exposée.
