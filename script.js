@@ -1,0 +1,3 @@
+const menu=document.querySelector('#menu'), links=document.querySelector('#links');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+links.addEventListener('click',e=>{if(e.target.matches('a')){links.classList.remove('open');menu.setAttribute('aria-expanded','false');}});
