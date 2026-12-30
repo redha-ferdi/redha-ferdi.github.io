@@ -1,10 +1,8 @@
 # Redha Ferdi — Portfolio professionnel
 
-<!-- pinkred:identity:start -->
 **pinkred | Portfolio professionnel — Redha Ferdi**
 
 *Infrastructure & Operations · Architecture IT · Cybersécurité et innovation*
-<!-- pinkred:identity:end -->
 
 **Infrastructure IT & Opérations • Cloud Hybride • Cybersécurité (RSSI)**
 
@@ -39,14 +37,10 @@ Portfolio statique présentant mon parcours (20+ ans d’expérience en environn
 - Les laboratoires et études de cas (dont Botium Toys et Pentest-Lab) sont des simulations pédagogiques isolées, pas des audits clients.
 - Les CV publiés sont des versions dépersonnalisées ; aucune donnée interne, configuration réelle ou coordonnée directe n’est exposée.
 
-<!-- pinkred:signature:start -->
 Démarche commune des projets présentés :
 
-Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
-
-La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue.
 
 **Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity**
 
 **Redha Ferdi | pinkred**
-<!-- pinkred:signature:end -->
